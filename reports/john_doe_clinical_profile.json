@@ -1,0 +1,50 @@
+{
+  "patient_demographics": {
+    "patient_id": "JD_001",
+    "name": "John Doe",
+    "date_of_birth": "1960-05-15",
+    "age": 64,
+    "gender": "Male",
+    "abha_id": "91-8273-6450-1122"
+  },
+  "medical_history": {
+    "comorbidities": [
+      {"condition": "Type 2 Diabetes Mellitus", "onset_year": 2015, "status": "Controlled"},
+      {"condition": "Hypertension", "onset_year": 2010, "status": "Partially Controlled"},
+      {"condition": "Hyperlipidemia", "onset_year": 2018, "status": "On Treatment"}
+    ]
+  },
+  "baseline_ecg_april_2024": {
+    "test_date": "2024-04-15",
+    "interpretation": "NORMAL SINUS RHYTHM",
+    "impression": "NORMAL ECG"
+  },
+  "latest_ecg_april_2025": {
+    "test_date": "2025-04-20",
+    "interpretation": "ABNORMAL - ISCHEMIC PATTERN",
+    "impression": "ISCHEMIC CHANGES - T-wave inversions with ST-segment depression"
+  },
+  "laboratory_results_trend": [
+    {
+      "date": "2024-04-15",
+      "hba1c": 7.2,
+      "ldl": 135,
+      "hdl": 38,
+      "triglycerides": 165
+    },
+    {
+      "date": "2024-12-10",
+      "hba1c": 7.8,
+      "ldl": 145,
+      "hdl": 35,
+      "triglycerides": 185
+    },
+    {
+      "date": "2025-04-20",
+      "hba1c": 8.1,
+      "ldl": 155,
+      "hdl": 32,
+      "triglycerides": 205
+    }
+  ]
+}
