@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/CardioSentinel-Dashboard/static/css/main.499be85e.css",
-    "main.js": "/CardioSentinel-Dashboard/static/js/main.e6259e6d.js",
+    "main.js": "/CardioSentinel-Dashboard/static/js/main.ab57a225.js",
     "index.html": "/CardioSentinel-Dashboard/index.html",
     "main.499be85e.css.map": "/CardioSentinel-Dashboard/static/css/main.499be85e.css.map",
-    "main.e6259e6d.js.map": "/CardioSentinel-Dashboard/static/js/main.e6259e6d.js.map"
+    "main.ab57a225.js.map": "/CardioSentinel-Dashboard/static/js/main.ab57a225.js.map"
   },
   "entrypoints": [
     "static/css/main.499be85e.css",
-    "static/js/main.e6259e6d.js"
+    "static/js/main.ab57a225.js"
   ]
 }
